@@ -18,6 +18,6 @@
 * Disponibilidade para download em todas as plataformas.
 * Segurança para os games. Caso o cliente precise formatar seu PC, a Steam salva todas as aquisições.
 * O máximo de praticidade na plataforma.
-* 
-* 
+
+
 
